@@ -1,0 +1,11 @@
+# Rahasia: jangan pernah di-commit
+.env
+
+
+# Hasil bot (dibuat ulang tiap hari)
+out/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
