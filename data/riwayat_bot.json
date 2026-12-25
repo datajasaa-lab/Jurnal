@@ -73,5 +73,30 @@
     },
     "ig_id": "18122825080791376",
     "threads_id": "18094000781271666"
+  },
+  {
+    "tanggal": "2026-12-25",
+    "topik": "Ide Bisnis & Kewirausahaan",
+    "jurnal_id": "https://doi.org/10.1111/jems.12576",
+    "konten": {
+      "topik": "Ide Bisnis & Kewirausahaan",
+      "topic_tag": "Bisnis",
+      "jurnal": {
+        "id": "https://doi.org/10.1111/jems.12576",
+        "judul": "AI adoption in America: Who, what, and where",
+        "penulis": "Kristina McElheran, J. Frank Li, Erik Brynjolfsson",
+        "tahun": 2024,
+        "sumber": "Journal of Economics & Management Strategy",
+        "link": "https://doi.org/10.1111/jems.12576"
+      },
+      "kartu": {
+        "judul": "Gua jadi lebih paham kalau AI masih cuma dipakai sedikit, kecuali di perusahaan gede, setelah baca jurnal ini.",
+        "isi": "Penelitian ini ngeliatin berapa banyak perusahaan pakai teknologi AI di AS, dan menemukan kalau cuma [[kurang dari 6%]] pakai AI, sementara perusahaan besar hampir pasti pakai sedikit."
+      },
+      "caption_ig": "Gua jadi lebih paham kalau AI masih cuma dipakai sedikit, kecuali di perusahaan gede, setelah baca jurnal ini.\n\nPenelitian ini ngeliatin berapa banyak perusahaan pakai teknologi AI di AS, dan menemukan kalau cuma kurang dari 6% pakai AI, sementara perusahaan besar hampir pasti pakai sedikit.\n\nSumber jurnal: AI adoption in America: Who, what, and where (Kristina McElheran, J. Frank Li, Erik Brynjolfsson, 2024), Journal of Economics & Management Strategy\nDOI: https://doi.org/10.1111/jems.12576\n\nIni ringkasan sederhana dari abstrak jurnal, bukan saran medis atau profesional. Baca jurnal aslinya untuk detail lengkap.\n\n#jurnal #penelitian #sains #bisnis #kewirausahaan #ideabisnis",
+      "teks_threads": "Gua jadi lebih paham kalau AI masih cuma dipakai sedikit, kecuali di perusahaan gede, setelah baca jurnal ini.\n\nSumber: AI adoption in America: Who, what, and where (2024)\nhttps://doi.org/10.1111/jems.12576"
+    },
+    "ig_id": "18118714400266386",
+    "threads_id": "18115258577305953"
   }
 ]
