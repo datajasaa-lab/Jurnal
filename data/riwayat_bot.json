@@ -148,5 +148,30 @@
     },
     "ig_id": "18030980702942373",
     "threads_id": "17916252306306633"
+  },
+  {
+    "tanggal": "2026-12-28",
+    "topik": "Kecerdasan Buatan (AI)",
+    "jurnal_id": "https://doi.org/10.1016/j.aiopen.2022.10.001",
+    "konten": {
+      "topik": "Kecerdasan Buatan (AI)",
+      "topic_tag": "AI",
+      "jurnal": {
+        "id": "https://doi.org/10.1016/j.aiopen.2022.10.001",
+        "judul": "A survey of transformers",
+        "penulis": "Tianyang Lin, Yuxin Wang, Xiangyang Liu",
+        "tahun": 2022,
+        "sumber": "AI Open",
+        "link": "https://doi.org/10.1016/j.aiopen.2022.10.001"
+      },
+      "kartu": {
+        "judul": "Gua jadi lebih paham [[varian transformer]] setelah baca jurnal ini.",
+        "isi": "Penelitian ini menyajikan tinjauan lengkap tentang banyak jenis transformer yang sudah dikembangkan, sehingga pembaca jadi ngerti perkembangan teknologi ini [[varian transformer]]."
+      },
+      "caption_ig": "Gua jadi lebih paham varian transformer setelah baca jurnal ini.\n\nPenelitian ini menyajikan tinjauan lengkap tentang banyak jenis transformer yang sudah dikembangkan, sehingga pembaca jadi ngerti perkembangan teknologi ini varian transformer.\n\nSumber jurnal: A survey of transformers (Tianyang Lin, Yuxin Wang, Xiangyang Liu, 2022), AI Open\nDOI: https://doi.org/10.1016/j.aiopen.2022.10.001\n\nIni ringkasan sederhana dari abstrak jurnal, bukan saran medis atau profesional. Baca jurnal aslinya untuk detail lengkap.\n\n#jurnal #penelitian #sains #ai #kecerdasanbuatan #teknologi",
+      "teks_threads": "Gua jadi lebih paham varian transformer setelah baca jurnal ini.\n\nSumber: A survey of transformers (2022)\nhttps://doi.org/10.1016/j.aiopen.2022.10.001"
+    },
+    "ig_id": "17916466842669954",
+    "threads_id": "18656391151059137"
   }
 ]
