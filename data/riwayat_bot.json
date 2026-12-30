@@ -198,5 +198,30 @@
     },
     "ig_id": "18459962566131801",
     "threads_id": "17957838654083789"
+  },
+  {
+    "tanggal": "2026-12-30",
+    "topik": "Produktivitas & Kebiasaan",
+    "jurnal_id": "https://doi.org/10.1038/s43016-021-00400-y",
+    "konten": {
+      "topik": "Produktivitas & Kebiasaan",
+      "topic_tag": "Produktivitas",
+      "jurnal": {
+        "id": "https://doi.org/10.1038/s43016-021-00400-y",
+        "judul": "Climate impacts on global agriculture emerge earlier in new generation of climate and crop models",
+        "penulis": "Jonas Jägermeyr, Christoph Müller, Alex C. Ruane",
+        "tahun": 2021,
+        "sumber": "Nature Food",
+        "link": "https://doi.org/10.1038/s43016-021-00400-y"
+      },
+      "kartu": {
+        "judul": "Kalau iklim terus panas, hasil jagung bisa turun drastis [[hasil jagung turun]] [[iklim panas]], setelah baca jurnal ini.",
+        "isi": "Penelitian ini membandingkan prediksi lama sama baru tentang hasil tanaman, terus nemuin kalau suhu lebih tinggi bikin hasil jagung turun drastis, [[hasil jagung turun]]."
+      },
+      "caption_ig": "Kalau iklim terus panas, hasil jagung bisa turun drastis hasil jagung turun iklim panas, setelah baca jurnal ini.\n\nPenelitian ini membandingkan prediksi lama sama baru tentang hasil tanaman, terus nemuin kalau suhu lebih tinggi bikin hasil jagung turun drastis, hasil jagung turun.\n\nSumber jurnal: Climate impacts on global agriculture emerge earlier in new generation of climate and crop models (Jonas Jägermeyr, Christoph Müller, Alex C. Ruane, 2021), Nature Food\nDOI: https://doi.org/10.1038/s43016-021-00400-y\n\nIni ringkasan sederhana dari abstrak jurnal, bukan saran medis atau profesional. Baca jurnal aslinya untuk detail lengkap.\n\n#jurnal #penelitian #sains #produktivitas #kebiasaan #fokus",
+      "teks_threads": "Kalau iklim terus panas, hasil jagung bisa turun drastis hasil jagung turun iklim panas, setelah baca jurnal ini.\n\nSumber: Climate impacts on global agriculture emerge earlier in new generation of climate and… (2021)\nhttps://doi.org/10.1038/s43016-021-00400-y"
+    },
+    "ig_id": "18137326513685692",
+    "threads_id": "18049608188841814"
   }
 ]
