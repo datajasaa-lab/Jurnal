@@ -223,5 +223,30 @@
     },
     "ig_id": "18137326513685692",
     "threads_id": "18049608188841814"
+  },
+  {
+    "tanggal": "2026-12-31",
+    "topik": "Belajar & Pendidikan",
+    "jurnal_id": "https://doi.org/10.1007/s42484-020-00036-4",
+    "konten": {
+      "topik": "Belajar & Pendidikan",
+      "topic_tag": "Belajar",
+      "jurnal": {
+        "id": "https://doi.org/10.1007/s42484-020-00036-4",
+        "judul": "Layerwise learning for quantum neural networks",
+        "penulis": "Andrea Skolik, Jarrod R. McClean, Masoud Mohseni",
+        "tahun": 2021,
+        "sumber": "Quantum Machine Intelligence",
+        "link": "https://doi.org/10.1007/s42484-020-00036-4"
+      },
+      "kartu": {
+        "judul": "Gua coba [[belajar bertahap]] biar [[error turun 8%]] dibanding cara biasa, setelah baca jurnal ini.",
+        "isi": "Penelitian ini nyoba cara [[belajar bertahap]] buat sirkuit kuantum, jadi modelnya bikin kesalahan 8% lebih sedikit dibanding cara biasa, jadi hasilnya lebih akurat dan lebih stabil saat dijalankan di komputer kuantum yang masih berisik."
+      },
+      "caption_ig": "Gua coba belajar bertahap biar error turun 8% dibanding cara biasa, setelah baca jurnal ini.\n\nPenelitian ini nyoba cara belajar bertahap buat sirkuit kuantum, jadi modelnya bikin kesalahan 8% lebih sedikit dibanding cara biasa, jadi hasilnya lebih akurat dan lebih stabil saat dijalankan di komputer kuantum yang masih berisik.\n\nSumber jurnal: Layerwise learning for quantum neural networks (Andrea Skolik, Jarrod R. McClean, Masoud Mohseni, 2021), Quantum Machine Intelligence\nDOI: https://doi.org/10.1007/s42484-020-00036-4\n\nIni ringkasan sederhana dari abstrak jurnal, bukan saran medis atau profesional. Baca jurnal aslinya untuk detail lengkap.\n\n#jurnal #penelitian #sains #belajar #pendidikan #tipsbelajar",
+      "teks_threads": "Gua coba belajar bertahap biar error turun 8% dibanding cara biasa, setelah baca jurnal ini.\n\nSumber: Layerwise learning for quantum neural networks (2021)\nhttps://doi.org/10.1007/s42484-020-00036-4"
+    },
+    "ig_id": "17920685820572085",
+    "threads_id": "18122150696107115"
   }
 ]
