@@ -273,5 +273,30 @@
     },
     "ig_id": "18138541582774460",
     "threads_id": "17901956598416697"
+  },
+  {
+    "tanggal": "2027-01-02",
+    "topik": "Lingkungan & Energi",
+    "jurnal_id": "https://doi.org/10.1002/bse.3089",
+    "konten": {
+      "topik": "Lingkungan & Energi",
+      "topic_tag": "Lingkungan",
+      "jurnal": {
+        "id": "https://doi.org/10.1002/bse.3089",
+        "judul": "Sustainable development, ESG performance and company market value: Mediating effect of financial performance",
+        "penulis": "Guangyou Zhou, Lian Liu, Sumei Luo",
+        "tahun": 2022,
+        "sumber": "Business Strategy and the Environment",
+        "link": "https://doi.org/10.1002/bse.3089"
+      },
+      "kartu": {
+        "judul": "Biar nilai perusahaan naik, gua perhatiin [[ESG]] dulu setelah baca jurnal ini.",
+        "isi": "Penelitian ini nyari tahu bagaimana [[ESG]] memengaruhi nilai pasar perusahaan dan menemukan peningkatan ESG bikin nilai pasar naik lewat kinerja keuangan yang lebih baik."
+      },
+      "caption_ig": "Biar nilai perusahaan naik, gua perhatiin ESG dulu setelah baca jurnal ini.\n\nPenelitian ini nyari tahu bagaimana ESG memengaruhi nilai pasar perusahaan dan menemukan peningkatan ESG bikin nilai pasar naik lewat kinerja keuangan yang lebih baik.\n\nSumber jurnal: Sustainable development, ESG performance and company market value: Mediating effect of financial performance (Guangyou Zhou, Lian Liu, Sumei Luo, 2022), Business Strategy and the Environment\nDOI: https://doi.org/10.1002/bse.3089\n\nIni ringkasan sederhana dari abstrak jurnal, bukan saran medis atau profesional. Baca jurnal aslinya untuk detail lengkap.\n\n#jurnal #penelitian #sains #lingkungan #energi #berkelanjutan",
+      "teks_threads": "Biar nilai perusahaan naik, gua perhatiin ESG dulu setelah baca jurnal ini.\n\nSumber: Sustainable development, ESG performance and company market value: Mediating effect of… (2022)\nhttps://doi.org/10.1002/bse.3089"
+    },
+    "ig_id": "18167586178506344",
+    "threads_id": "17962825806326308"
   }
 ]
